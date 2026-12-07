@@ -8,7 +8,7 @@
   <p>
     <a href="https://level-up-new.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge&logo=vercel" alt="Vercel" /></a>
     <a href="https://levelup-new-backend.onrender.com"><img src="https://img.shields.io/badge/Backend_API-Render-46E3B7?style=for-the-badge&logo=render" alt="Render" /></a>
-    <a href="https://github.com/Prajeeth-12/LevelUP-new/tree/new-theme-layrs"><img src="https://img.shields.io/badge/Branch-new--theme--layrs-EA580C?style=for-the-badge&logo=git" alt="Branch" /></a>
+    <a href="https://github.com/jeethgame/LevelUp"><img src="https://img.shields.io/badge/GitHub-jeethgame%2FLevelUp-EA580C?style=for-the-badge&logo=github" alt="GitHub" /></a>
   </p>
 
   <p>
@@ -291,10 +291,9 @@ The user arrives at a pre-populated dashboard on first login — not an empty pa
 - **Git**
 
 ```bash
-# Clone repository and switch to the active branch
-git clone https://github.com/Prajeeth-12/LevelUP-new.git
-cd LevelUP-new
-git checkout new-theme-layrs
+# Clone repository
+git clone https://github.com/jeethgame/LevelUp.git
+cd LevelUp
 ```
 
 ### 2. Backend Setup (FastAPI)
@@ -344,7 +343,7 @@ npm run dev -- --port 3000
 
 - **Live Application (Vercel):** [https://level-up-new.vercel.app](https://level-up-new.vercel.app)
 - **Backend API Service (Render):** [https://levelup-new-backend.onrender.com](https://levelup-new-backend.onrender.com)
-- **GitHub Repository:** [https://github.com/Prajeeth-12/LevelUP-new](https://github.com/Prajeeth-12/LevelUP-new) (Branch: `new-theme-layrs`)
+- **GitHub Repository:** [https://github.com/jeethgame/LevelUp](https://github.com/jeethgame/LevelUp)
 - **Documentation (PDF):** [`docs/LevelUP_Solution_Documentation.pdf`](docs/LevelUP_Solution_Documentation.pdf)
 
 ---
